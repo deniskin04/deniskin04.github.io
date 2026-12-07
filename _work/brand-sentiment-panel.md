@@ -39,7 +39,8 @@ pages = tweepy.Paginator(
 )
 for page in pages:
     rows = [parse_tweet(t, brand) for t in page.data or []]
-    with sqlite3.connect(DB_PATH) as con:   # save every page: a crash loses one page at most
+    # save every page, so a crash loses one page at most
+    with sqlite3.connect(DB_PATH) as con:
         pd.DataFrame(rows).to_sql("scraped_tweets", con, if_exists="append")
 ```
 <p class="code-note">Excerpt from the collection notebook, lightly edited. The API keys are read from local files and were never committed.</p>

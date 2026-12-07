@@ -56,7 +56,8 @@ buffer = []
 for i in tqdm(range(0, len(df), 32)):
     batch = df.iloc[i:i + 32]
     preds = clf(batch["text"].tolist())
-    buffer += [(k, p["label"], p["score"]) for k, p in zip(batch["comment_key"], preds)]
+    keys = batch["comment_key"]
+    buffer += [(k, p["label"], p["score"]) for k, p in zip(keys, preds)]
     if len(buffer) >= 1000:                 # flush often so an interrupt loses little
         save_batch(DB, buffer); buffer.clear()
 save_batch(DB, buffer)
