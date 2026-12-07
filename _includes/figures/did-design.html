@@ -1,0 +1,22 @@
+<figure class="figure figure-schematic"><div class="figure-frame">
+<p class="figure-title">Difference-in-differences setup</p>
+<p class="figure-sub">Brands that took a public position vs. comparison brands, before and after the event. <span class="badge">Design sketch · not results</span></p>
+<ul class="legend"><li><i class="k1"></i>Brands that responded publicly</li><li><i class="k2"></i>Comparison brands</li></ul>
+<svg class="viz" viewBox="0 0 720 250" role="img" aria-label="Design sketch of a difference-in-differences comparison around an event">
+  <line class="grid" x1="60" x2="700" y1="40" y2="40"/><line class="grid" x1="60" x2="700" y1="100" y2="100"/><line class="grid" x1="60" x2="700" y1="160" y2="160"/>
+  <line class="axis" x1="60" x2="700" y1="200" y2="200"/>
+  <line x1="400" x2="400" y1="24" y2="200" style="stroke: var(--ink-3)" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="400" y="18" text-anchor="middle" class="t-strong">Event</text>
+  <path d="M70 88 C150 84 250 90 400 84" class="stroke-s1" stroke-width="2.5" fill="none" style="stroke: var(--series-1)"/>
+  <path d="M70 128 C150 124 250 130 400 124" stroke-width="2.5" fill="none" style="stroke: var(--series-2)"/>
+  <path d="M400 124 C500 120 600 126 690 120" stroke-width="2.5" fill="none" style="stroke: var(--series-2)"/>
+  <path d="M400 84 C500 80 600 86 690 80" stroke-width="2" fill="none" stroke-dasharray="3 6" style="stroke: var(--series-1)"/>
+  <path d="M400 84 C470 80 560 70 690 66" stroke-width="2.5" fill="none" style="stroke: var(--series-1); opacity:.35"/>
+  <path d="M400 84 C470 92 560 104 690 108" stroke-width="2.5" fill="none" style="stroke: var(--series-1); opacity:.35"/>
+  <text x="696" y="62" class="t-muted" text-anchor="end">?</text><text x="696" y="122" class="t-muted" text-anchor="end"></text>
+  <text x="230" y="222" text-anchor="middle" class="t-muted">Before: trends should move together</text>
+  <text x="550" y="222" text-anchor="middle" class="t-muted">After: does the gap change?</text>
+  <text x="56" y="44" text-anchor="end" class="t-muted">+</text><text x="56" y="164" text-anchor="end" class="t-muted">−</text>
+  <text x="30" y="104" text-anchor="middle" class="t-muted" transform="rotate(-90 30 104)">Weekly sentiment</text>
+</svg>
+</div><figcaption>The dotted line is the counterfactual: where the responding brands would be if they had followed the comparison brands’ trend. The model estimates the post-event gap against that line. This sketch shows the design only; results are withheld until publication.</figcaption></figure>

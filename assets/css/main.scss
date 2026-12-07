@@ -170,14 +170,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
   .portrait::before { inset: .7rem -.7rem -.7rem .7rem; }
 }
 
-/* ---------- home: proof strip ---------- */
-.proof { border-block: 1px solid var(--rule); background: var(--bg-raised); }
-.proof ul { list-style: none; margin: 0 auto; padding: 1.6rem 1.5rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; max-width: var(--wrap); }
-.proof li { display: flex; flex-direction: column; gap: .25rem; }
-.proof strong { font: 600 clamp(1.6rem, 1.2rem + 1.3vw, 2.2rem)/1.1 var(--serif); letter-spacing: -.02em; }
-.proof span { font-size: .88rem; color: var(--ink-3); line-height: 1.4; }
-@media (max-width: 720px) { .proof ul { grid-template-columns: repeat(2, 1fr); } }
-
 /* ---------- sections ---------- */
 .section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 2.25rem; }
@@ -207,28 +199,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 .card-result strong { font: 600 1.15rem/1 var(--serif); color: var(--accent); white-space: nowrap; }
 .card .chips { margin-top: .2rem; }
 
-/* featured (first) card spans the row on wide screens */
-@media (min-width: 761px) {
-  .work-grid .card:first-child { grid-column: 1 / -1; flex-direction: row; }
-  .work-grid .card:first-child .card-thumb { flex: 0 0 46%; aspect-ratio: auto; min-height: 260px; border-bottom: 0; border-right: 1px solid var(--rule); }
-  .work-grid .card:first-child h3 { font-size: 1.6rem; }
-}
 .card-result em { font-style: normal; font-weight: 600; color: var(--accent); }
-
-/* ---------- process & toolkit ---------- */
-.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; counter-reset: step; }
-.steps li { counter-increment: step; padding: 1.4rem; background: var(--bg-raised); border: 1px solid var(--rule); border-radius: var(--radius); }
-.steps li::before { content: "0" counter(step); display: block; font: 600 .8rem/1 var(--mono); color: var(--accent); margin-bottom: .9rem; }
-.steps h3 { font-size: 1.1rem; margin-bottom: .4rem; }
-.steps p { font-size: .93rem; color: var(--ink-2); margin: 0; }
-@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
-
-.toolkit { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
-.toolkit h3 { font: 600 .8rem/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-bottom: .8rem; }
-.toolkit ul { margin: 0; padding: 0; list-style: none; }
-.toolkit li { padding: .45rem 0; border-bottom: 1px solid var(--rule); font-size: .95rem; }
-@media (max-width: 760px) { .toolkit { grid-template-columns: 1fr; gap: 1.5rem; } }
 
 /* ---------- CTA band ---------- */
 .cta { text-align: center; }
@@ -374,6 +345,49 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 .topic-col li:last-child { border-bottom: 0; }
 .topic-note { font-size: .82rem; color: var(--ink-3); margin: 0; }
 .outcomes strong { font-size: 1.25rem; line-height: 1.25; }
+
+/* ---------- code ---------- */
+:root { --code-bg: #f4f2ec; --tk-k: #8b3fbf; --tk-s: #2f7d32; --tk-c: #8a8f98; --tk-n: #b5531a; --tk-f: #1f4fbf; }
+@mixin dark-code { --code-bg: #121722; --tk-k: #c9a2f2; --tk-s: #9ad39c; --tk-c: #7d8594; --tk-n: #f0a46e; --tk-f: #8fb0ff; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) { @include dark-code; } }
+:root[data-theme="dark"] { @include dark-code; }
+code { font: .88em/1.5 var(--mono); background: var(--bg-sunken); padding: .1em .35em; border-radius: 5px; }
+.highlighter-rouge { position: relative; margin: 1.2rem 0 1.6rem; }
+.highlighter-rouge::before {
+  content: attr(data-lang); position: absolute; top: .55rem; right: .8rem;
+  font: 600 .68rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3);
+}
+.language-python::before { content: "Python"; }
+.language-r::before { content: "R"; }
+.language-sql::before { content: "SQL"; }
+pre.highlight {
+  margin: 0; padding: 1.1rem 1.2rem; overflow-x: auto; border-radius: 12px;
+  background: var(--code-bg); border: 1px solid var(--rule);
+  font: .84rem/1.6 var(--mono); tab-size: 4;
+}
+pre.highlight code { background: none; padding: 0; font: inherit; }
+.highlight .k, .highlight .kn, .highlight .kd, .highlight .kc, .highlight .ow, .highlight .nb { color: var(--tk-k); }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sd, .highlight .si { color: var(--tk-s); }
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cp { color: var(--tk-c); font-style: italic; }
+.highlight .m, .highlight .mi, .highlight .mf { color: var(--tk-n); }
+.highlight .nf, .highlight .fm, .highlight .nc { color: var(--tk-f); }
+.code-note { font-size: .84rem; color: var(--ink-3); margin: -.9rem 0 1.6rem; }
+
+/* ---------- skills & other projects ---------- */
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+@media (max-width: 760px) { .skills { grid-template-columns: 1fr; } }
+.skill { background: var(--bg-raised); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1.3rem 1.4rem; }
+.skill h3 { font-size: 1.1rem; margin-bottom: .6rem; }
+.skill p { margin: 0; font-size: .94rem; color: var(--ink-2); }
+.skill .tools { margin-top: .8rem; font: .8rem/1.6 var(--mono); color: var(--ink-3); }
+.projects-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.projects-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem 2rem; padding: 1.2rem 0; border-bottom: 1px solid var(--rule); }
+.projects-list h3 { font-size: 1.08rem; margin: 0 0 .25rem; }
+.projects-list p { margin: 0; color: var(--ink-2); font-size: .95rem; }
+.projects-list .stack { grid-column: 1 / -1; font: .78rem/1.5 var(--mono); color: var(--ink-3); }
+.projects-list .meta { font-size: .85rem; color: var(--ink-3); white-space: nowrap; }
+.projects-list .meta a { color: var(--accent); }
+@media (max-width: 600px) { .projects-list li { grid-template-columns: 1fr; } }
 
 /* ---------- about / cv ---------- */
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 3.5rem; align-items: start; }

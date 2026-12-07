@@ -1,10 +1,10 @@
 # Site settings ---------------------------------------------------------------
 title: Slava Deniskin
 author: Viacheslav (Slava) Deniskin
-tagline: Mixed-methods researcher
+tagline: Data science and survey research
 description: >-
-  Slava Deniskin, PhD, is a mixed-methods researcher who studies consumer
-  decision-making. Research case studies, CV and contact information.
+  Slava Deniskin, PhD, works on experimentation, causal inference and survey
+  research in Python and R. Project case studies, CV and contact information.
 url: https://www.vdeniskin.com
 baseurl: ""
 lang: en

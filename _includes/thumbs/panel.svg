@@ -1,0 +1,9 @@
+<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+  <g stroke="currentColor" stroke-opacity=".15"><path d="M36 40h248M36 80h248M36 120h248"/></g>
+  <path d="M176 26v112" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-opacity=".6"/>
+  <path d="M40 96c22-3 44-1 66-4s46 0 70-3" stroke="currentColor" stroke-width="3" stroke-opacity=".45" stroke-linecap="round"/>
+  <path d="M176 89c24-2 48 1 72-1s24 0 36-1" stroke="currentColor" stroke-width="3" stroke-opacity=".45" stroke-linecap="round"/>
+  <path d="M40 74c22-3 44-1 66-4s46 0 70-3" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M176 67c20 6 40 18 62 22s34 4 46 4" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="176" cy="67" r="6" fill="currentColor"/>
+</svg>

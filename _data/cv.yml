@@ -2,37 +2,39 @@
 # emails here — the site is public.
 
 experience:
-  - role: Quantitative & User Researcher (PhD researcher)
+  - role: Doctoral Researcher
     org: University of Kansas, School of Business
     when: 2021 – 2026
     points:
-      - Led 80+ end-to-end mixed-methods studies (N = 80–300 each), spanning survey design, in-depth interviews, concept testing and online A/B experiments.
-      - Designed controlled experiments on creative and messaging variants to measure their effect on brand attitudes; analyzed in R with ANOVA, regression, mediation and factor analysis.
-      - Partnered with nonprofit leadership to diagnose low engagement; designed a multi-study program and A/B tests whose winning message improved click-through in a live campaign.
-      - Analyzed 6+ months of social media data across 50+ brands using regression, time-series and difference-in-differences methods.
-      - Synthesized 200+ unstructured sources with NLP and topic modeling for marketing and product stakeholders.
-  - role: Research Consultant (freelance)
+      - Designed and analyzed 100+ randomized experiments (N = 20,000+) in Qualtrics and R on how ad messaging, brand stances and pricing shift consumer choice, using linear, logistic and mixed-effects models.
+      - Ran a three-month field experiment with a nonprofit partner using live paid social ads; an inconclusive first A/B test stopped a planned spend, and a redesigned five-variant test found a winning message at lower cost.
+      - Built a brand-by-week panel of 1.1M+ tweets on 8 brands (Python collection, NLTK sentiment) and fit fixed-effects difference-in-differences models in R around 2022 news events.
+      - Explained why consumers misjudge others’ support for brand initiatives with SEM and bootstrapped mediation across 5 experiments (N = 1,700+).
+      - Built a structural topic model of 148 marketing articles (2000–2024) to map how brand activism research differs from CSR research.
+      - Replicated a single-city marketing study nationally on a 3.76M-review Yelp panel linked to Census data, using fixed-effects negative binomial and IV models.
+  - role: Graduate Research Assistant
+    org: University of Kansas
+    when: 2023
+    points:
+      - Built an R record-linkage pipeline tying new products to store sales, batch-matching 288K+ records across 46 categories and replacing months of manual matching.
+      - Measured store rollout of 250+ product launches and segmented them by rollout speed with k-means clustering.
+  - role: Freelance Data Science Consultant
     org: Remote
     when: 2025 – present
     points:
-      - Interviewed self-published authors to redefine success metrics; recommendations improved ad conversion.
-      - Designed and built an interactive dashboard and data pipeline giving creators near-real-time performance feedback.
+      - Built a Python ETL pipeline and SQLite database of about 90,000 reader comments, with transformer sentiment scoring, topic models and a Dash dashboard for a group of authors.
+      - Modeled about 2,000 social media posts with STM topic models and negative binomial models of views and likes per reach.
+      - Built a self-serve R Shiny tool on employee-level HR records for a public-sector client’s budgeting.
   - role: Instructor of Record & Teaching Assistant
     org: University of Kansas · The University of Texas at Dallas
     when: 2020 – 2026
     points:
       - Taught Digital Marketing & Social Media (two semesters; student ratings 4.2 and 4.6 / 5), with a focus on analytics, A/B testing and conversion optimization.
-      - Guest-lectured on influencer marketing and integrated marketing communications; 300+ students and participants reached.
   - role: Summer Intern
     org: Kraft Heinz UK, London
     when: 2018
     points:
-      - Partnered with sales leadership to define 5 KPIs and built an Excel dashboard over weekly field data to inform customer-retention strategy.
-  - role: Intern
-    org: John Deere, Moscow
-    when: 2017
-    points:
-      - Early-career experience in business operations and stakeholder communication.
+      - Built a weekly sales KPI dashboard and ran conjoint surveys at 20+ outlets to recommend a value pack.
 
 education:
   - degree: Ph.D., Marketing (Consumer Behavior)
@@ -49,17 +51,21 @@ education:
     note: "Second Class, Upper Division"
 
 honors:
+  - when: PhD
+    what: Research grant ($7,500); presentations at ACR and SCP
   - when: 2021
     what: Runner-up, I-COM Data Science Hackathon
   - when: 2018
     what: Runner-up, Warwick University Hult Prize
 
 skills:
-  - label: Research methods
-    value: User interviews, concept & usability testing, surveys, experiment design, A/B testing, factor & mediation analysis, regression, multilevel models, time series, difference-in-differences
-  - label: Text & data
-    value: NLP, topic modeling (LDA, STM), sentiment analysis, dashboards & data pipelines
+  - label: Experimentation & causal inference
+    value: A/B and field experiments, factorial designs, power analysis, difference-in-differences, event studies, panel fixed effects, IV/2SLS, regression discontinuity, mediation
+  - label: Modeling & ML
+    value: GLMs (linear, logistic, probit, negative binomial), mixed-effects and structural equation models, text classification, sentiment analysis, topic models (LDA, STM, BERTopic), k-means clustering
+  - label: Survey research
+    value: Questionnaire and scale design, Qualtrics, online panels (Prolific), conjoint, reliability and factor analysis, open-ended coding
   - label: Tools
-    value: R (tidyverse, ggplot2, Shiny), Python (pandas, Dash), SQL, Qualtrics, SPSS, Tableau, Excel
+    value: Python (pandas, NumPy, scikit-learn, NLTK, transformers, Dash, FastAPI), R (tidyverse, lme4, lavaan, plm, stm, Shiny), SQL, Git, Stata
   - label: Languages
     value: English and Russian (fluent), German

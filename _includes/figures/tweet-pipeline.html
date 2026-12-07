@@ -1,0 +1,31 @@
+<figure class="figure"><div class="figure-frame">
+<p class="figure-title">Data pipeline</p>
+<p class="figure-sub">Collection and scoring in Python, modeling in R.</p>
+<svg class="viz" viewBox="0 0 720 150" role="img" aria-label="Pipeline: full-archive API search, SQLite, VADER sentiment, brand-week panel, fixed-effects models">
+  <defs><marker id="tp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill: var(--ink-3)"/></marker></defs>
+  <rect class="box" x="4" y="30" width="126" height="88" rx="12"/>
+  <text x="67" y="62" text-anchor="middle" class="t-strong">Collect</text>
+  <text x="67" y="82" text-anchor="middle" class="t-muted">tweepy, full-</text>
+  <text x="67" y="98" text-anchor="middle" class="t-muted">archive search</text>
+  <path class="arrow" d="M134 74h16" marker-end="url(#tp-a)"/>
+  <rect class="box" x="154" y="30" width="126" height="88" rx="12"/>
+  <text x="217" y="62" text-anchor="middle" class="t-strong">Store</text>
+  <text x="217" y="82" text-anchor="middle" class="t-muted">pandas →</text>
+  <text x="217" y="98" text-anchor="middle" class="t-muted">SQLite</text>
+  <path class="arrow" d="M284 74h16" marker-end="url(#tp-a)"/>
+  <rect class="box" x="304" y="30" width="126" height="88" rx="12"/>
+  <text x="367" y="62" text-anchor="middle" class="t-strong">Score</text>
+  <text x="367" y="82" text-anchor="middle" class="t-muted">NLTK VADER</text>
+  <text x="367" y="98" text-anchor="middle" class="t-muted">per tweet</text>
+  <path class="arrow" d="M434 74h16" marker-end="url(#tp-a)"/>
+  <rect class="box" x="454" y="30" width="126" height="88" rx="12"/>
+  <text x="517" y="62" text-anchor="middle" class="t-strong">Aggregate</text>
+  <text x="517" y="82" text-anchor="middle" class="t-muted">brand × week</text>
+  <text x="517" y="98" text-anchor="middle" class="t-muted">panel</text>
+  <path class="arrow" d="M584 74h16" marker-end="url(#tp-a)"/>
+  <rect class="box-accent" x="604" y="30" width="112" height="88" rx="12"/>
+  <text x="660" y="62" text-anchor="middle" class="t-strong">Model</text>
+  <text x="660" y="82" text-anchor="middle" class="t-muted">FE diff-in-</text>
+  <text x="660" y="98" text-anchor="middle" class="t-muted">diff (plm)</text>
+</svg>
+</div></figure>

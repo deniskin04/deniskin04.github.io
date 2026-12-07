@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Slava Deniskin, PhD · Mixed-methods researcher
+title: Slava Deniskin, PhD · Data science and survey research
 ---
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Mixed-methods researcher · PhD in Marketing</p>
-      <h1>I research how people make <em>decisions.</em></h1>
-      <p class="lede">I’m Slava Deniskin. I have a PhD in Marketing from the University of Kansas, where I specialized in consumer behavior. Most of my work pairs interviews and surveys with online experiments, and I often add text analysis on top. I’ve run more than 80 studies, from small pilots to multi-study projects with outside partners.</p>
+      <p class="eyebrow">Experimentation · Causal inference · Survey research</p>
+      <h1>I design experiments and <em>analyze</em> behavioral data.</h1>
+      <p class="lede">I’m Slava Deniskin. During my PhD at the University of Kansas I designed and analyzed more than 100 randomized experiments, from online survey experiments to A/B tests in live ad campaigns. I work in Python, R and SQL, and I build the pipelines too: I collected and scored 1.1 million tweets for a panel study, and I run a comment-analytics pipeline for a freelance client.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="#work">See my work {% include icon.html name="arrow" %}</a>
         <a class="btn" href="{{ '/contact/' | relative_url }}">Contact</a>
@@ -21,22 +21,13 @@ title: Slava Deniskin, PhD · Mixed-methods researcher
   </div>
 </section>
 
-<section class="proof" aria-label="Highlights">
-  <ul>
-    <li><strong>80+</strong><span>studies designed and run</span></li>
-    <li><strong>~2,000</strong><span>participants in my dissertation experiments</span></li>
-    <li><strong>148</strong><span>papers in my literature topic model</span></li>
-    <li><strong>300+</strong><span>students taught</span></li>
-  </ul>
-</section>
-
 <section class="section" id="work">
   <div class="wrap">
     <div class="section-head">
       <div>
         <h2>Selected work</h2>
       </div>
-      <p>Partners and participants are anonymized. Two of these projects aren’t published yet, so their pages describe the design and the direction of the results without the estimates.</p>
+      <p>Partners and clients are anonymized. Some of this research isn’t published yet, so those pages describe the design and the direction of the results without the estimates.</p>
     </div>
     <div class="work-grid">
       {% assign works = site.work | sort: "order" %}
@@ -45,33 +36,64 @@ title: Slava Deniskin, PhD · Mixed-methods researcher
   </div>
 </section>
 
-<section class="section section-alt" id="approach">
+<section class="section section-alt" id="skills">
   <div class="wrap">
     <div class="section-head">
       <div>
-        <h2>How I work</h2>
+        <h2>Skills</h2>
       </div>
     </div>
-    <ol class="steps">
-      <li><h3>Scope</h3><p>Figure out which decision the research should inform and what result would change it, before collecting any data.</p></li>
-      <li><h3>Explore</h3><p>Look at data that already exists first. If the problem is still unclear after that, talk to people or watch them use the product.</p></li>
-      <li><h3>Test</h3><p>Turn the most likely explanations into experiments or surveys that can rule them in or out.</p></li>
-      <li><h3>Report</h3><p>Write up the results and my recommendations, with an honest note on how confident I am in each finding.</p></li>
-    </ol>
-    <div class="toolkit">
-      <div>
-        <h3>Qualitative</h3>
-        <ul><li>Moderated 1:1 interviews</li><li>Concept testing</li><li>Observational lab sessions</li><li>Thematic synthesis &amp; codebooks</li><li>Persona development</li></ul>
+    <div class="skills">
+      <div class="skill">
+        <h3>Experimentation and causal inference</h3>
+        <p>A/B and field experiments, factorial and within-subjects designs, power analysis, difference-in-differences and event studies, panel fixed effects, IV/2SLS, regression discontinuity, mediation.</p>
       </div>
-      <div>
-        <h3>Quantitative</h3>
-        <ul><li>Survey &amp; experiment design, A/B tests</li><li>ANOVA, regression, mediation &amp; moderation</li><li>Multilevel &amp; mixed-effects models</li><li>Measurement, scales &amp; reliability</li><li>Time series &amp; difference-in-differences</li></ul>
+      <div class="skill">
+        <h3>Statistical modeling and ML</h3>
+        <p>Linear, logistic and negative binomial GLMs, mixed-effects and structural equation models, text classification and sentiment models, topic models (LDA, STM, BERTopic), k-means clustering.</p>
       </div>
-      <div>
-        <h3>Data &amp; tools</h3>
-        <ul><li>R, Python, SQL</li><li>Qualtrics, Prolific &amp; online panels</li><li>Text mining &amp; topic models</li><li>Dashboards: Dash, Shiny, Tableau</li><li>AI-assisted analysis (Claude Code, Codex)</li></ul>
+      <div class="skill">
+        <h3>Survey research</h3>
+        <p>Questionnaire and scale design, randomization and survey flow in Qualtrics, online panels such as Prolific, data-quality screening, reliability and factor analysis, coding of open-ended answers, conjoint.</p>
+      </div>
+      <div class="skill">
+        <h3>Python and data engineering</h3>
+        <p>ETL into SQLite and SQL databases, API collection and web scraping, record linkage and fuzzy matching, Hugging Face models, dashboards in Dash and Shiny, Git.</p>
+        <p class="tools">pandas · NumPy · scikit-learn · NLTK · transformers · BERTopic · Plotly · FastAPI · R: tidyverse, lme4, lavaan, plm, stm</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section" id="more">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Other projects</h2>
+      </div>
+    </div>
+    <ul class="projects-list">
+      <li>
+        <div><h3>Survey builder</h3><p>A local tool for building research surveys, with branching, randomization and a live respondent preview that explains each value the logic produces.</p></div>
+        <span class="meta">In progress</span>
+        <span class="stack">Python · FastAPI · Pydantic · pytest · React · TypeScript</span>
+      </li>
+      <li>
+        <div><h3>Competition and online reviews</h3><p>A national replication of a single-city study on a panel of 3.76 million Yelp reviews linked to Census data, using fixed-effects negative binomial and IV models.</p></div>
+        <span class="meta">PhD research</span>
+        <span class="stack">R · fixed-effects negative binomial · IV · Census data</span>
+      </li>
+      <li>
+        <div><h3>Product launch record linkage</h3><p>A batch fuzzy-matching pipeline that linked 288,000 new-product records across 46 categories to retail sales data, replacing a manual matching process. I then clustered launches by how fast they rolled out to stores.</p></div>
+        <span class="meta">Research assistant</span>
+        <span class="stack">R · string distance matching · k-means</span>
+      </li>
+      <li>
+        <div><h3>Social media engagement models</h3><p>Topic models of about 2,000 social media posts and negative binomial models of views and likes with reach as an exposure offset, to see which content topics drive engagement.</p></div>
+        <span class="meta">Freelance</span>
+        <span class="stack">Python (API collection) · R · stm · MASS</span>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -82,6 +104,7 @@ title: Slava Deniskin, PhD · Mixed-methods researcher
     <div class="btn-row">
       <a class="btn btn-primary" href="mailto:{{ site.email }}">{% include icon.html name="mail" %} {{ site.email }}</a>
       <a class="btn" href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener">{% include icon.html name="linkedin" %} LinkedIn</a>
+      <a class="btn" href="https://github.com/{{ site.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %} GitHub</a>
     </div>
   </div>
 </section>

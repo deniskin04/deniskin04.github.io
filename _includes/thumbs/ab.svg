@@ -1,0 +1,10 @@
+<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+  <path d="M30 128h260" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M40 128C80 128 92 52 128 52s48 76 88 76" stroke="currentColor" stroke-width="3" stroke-opacity=".45"/>
+  <path d="M40 128C80 128 92 52 128 52s48 76 88 76" fill="currentColor" fill-opacity=".08"/>
+  <path d="M96 128c40 0 52-90 88-90s48 90 88 90" stroke="currentColor" stroke-width="3.5"/>
+  <path d="M96 128c40 0 52-90 88-90s48 90 88 90" fill="currentColor" fill-opacity=".14"/>
+  <path d="M128 46v82M184 32v96" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 5" stroke-opacity=".6"/>
+  <text x="128" y="148" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor" fill-opacity=".6" font-family="system-ui, sans-serif">A</text>
+  <text x="184" y="148" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor" font-family="system-ui, sans-serif">B</text>
+</svg>
