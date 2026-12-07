@@ -3,10 +3,9 @@ title: "Creator analytics: from raw stats to decisions"
 order: 3
 thumb: dashboard
 kicker: "Freelance · UX research + data product"
-summary: "Interviews with self-published authors redefined what “success” means for them. The data pipeline and dashboard built from those findings contributed to a 13% lift in ad conversion."
+summary: "Interviews with self-published authors redefined what “success” means for them, and shaped the data pipeline and dashboard I built so they could act on it."
 chips: ["User interviews", "Metric definition", "ETL pipeline", "Dashboard", "NLP"]
-result_value: "+13%"
-result_label: "ad conversion after interview-led changes"
+takeaway: "The problem wasn’t missing charts. Authors had no shared definition of success."
 dek: "A group of successful self-published authors had plenty of data and no way to use it. Stats were fragmented, exports were manual, and nobody agreed on what a good week looked like. I started with interviews, not charts."
 glance:
   - label: Role
@@ -14,17 +13,18 @@ glance:
   - label: Client
     value: "Established authors on a large web-fiction platform (anonymized)"
   - label: Timeline
-    value: "Nov 2025 – present · weekly iterations"
+    value: "2025 – present · weekly iterations"
   - label: Tools
     value: "Python (pandas, Dash, Plotly), SQLite, R (stm), browser extension"
+status: "<strong>Confidential client work.</strong> Performance figures stay with the client, so this page focuses on process and outcomes."
 outcomes:
-  - value: "+13%"
-    label: "Ad conversion after recommendations from the interview phase"
-  - value: "2 new KPIs"
+  - value: "New success metrics"
     label: "Comment volume and comment sentiment, which nobody had tracked before"
-  - value: "1 click"
-    label: "Full stats export, replacing a manual, page-by-page process"
-privacy_note: "Client, platform, titles and all performance numbers are withheld. The dashboard is shown as a wireframe; no client data appears on this page."
+  - value: "One-click data"
+    label: "A browser extension replaced a manual, page-by-page export"
+  - value: "Better ad spend"
+    label: "Interview-led recommendations improved ad conversion"
+privacy_note: "Client, platform, titles and all performance figures are withheld. The dashboard is shown as a wireframe; no client data appears on this page."
 ---
 
 <h2><span class="num">01</span> The problem</h2>
@@ -69,7 +69,7 @@ The brief was “build us a dashboard.” The interviews showed that the real ga
 
 - **Defined success.** Comment volume and sentiment are now the metrics authors check first.
 - **Better capacity planning.** Authors used the timeline view to settle on how many titles to keep live at once, which improved both output and work–life balance.
-- **Smarter ad spend.** A clear signal for which titles to promote, plus interview-led recommendations, contributed to a **13% improvement in ad conversion**.
+- **Smarter ad spend.** A clear signal for which titles to promote, plus interview-led recommendations, **improved ad conversion**.
 
 <div class="callout">
 <p class="eyebrow">The real shift</p>

@@ -207,6 +207,14 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 .card-result strong { font: 600 1.15rem/1 var(--serif); color: var(--accent); white-space: nowrap; }
 .card .chips { margin-top: .2rem; }
 
+/* featured (first) card spans the row on wide screens */
+@media (min-width: 761px) {
+  .work-grid .card:first-child { grid-column: 1 / -1; flex-direction: row; }
+  .work-grid .card:first-child .card-thumb { flex: 0 0 46%; aspect-ratio: auto; min-height: 260px; border-bottom: 0; border-right: 1px solid var(--rule); }
+  .work-grid .card:first-child h3 { font-size: 1.6rem; }
+}
+.card-result em { font-style: normal; font-weight: 600; color: var(--accent); }
+
 /* ---------- process & toolkit ---------- */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; counter-reset: step; }
 .steps li { counter-increment: step; padding: 1.4rem; background: var(--bg-raised); border: 1px solid var(--rule); border-radius: var(--radius); }
@@ -292,7 +300,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 .callout p:last-child { margin-bottom: 0; }
 .callout .eyebrow { margin-bottom: .5rem; }
 .note-anon { display: flex; gap: .7rem; align-items: flex-start; font-size: .86rem; color: var(--ink-3); border-top: 1px solid var(--rule); padding-top: 1.2rem; margin-top: 3rem; }
-.note-anon svg { flex: none; width: 1rem; height: 1rem; margin-top: .2rem; }
+.note-anon svg, .status svg { flex: none; width: 1rem; height: 1rem; margin-top: .2rem; }
 .cs-next { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 2rem 0 4rem; }
 .cs-next a { display: block; padding: 1.2rem 1.3rem; border: 1px solid var(--rule); border-radius: var(--radius); text-decoration: none; color: var(--ink); background: var(--bg-raised); }
 .cs-next a:hover { border-color: var(--accent); }
@@ -316,7 +324,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 .viz .t-strong { fill: var(--ink); font-weight: 600; }
 .viz .t-muted { fill: var(--ink-3); font-size: 13px; }
 .viz .grid line, .viz line.grid { stroke: var(--grid); stroke-width: 1; }
-.viz .axis line { stroke: var(--ink-3); stroke-width: 1; }
+.viz .axis line, .viz line.axis { stroke: var(--ink-3); stroke-width: 1.25; }
 .viz .s1 { fill: var(--series-1); }
 .viz .s2 { fill: var(--series-2); }
 .viz .stroke-s1 { stroke: var(--series-1); }
@@ -343,6 +351,29 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
   padding: .45rem .6rem; border-radius: 8px; max-width: 260px; box-shadow: var(--shadow);
 }
 .tip.on { opacity: 1; transform: none; }
+
+.badge {
+  display: inline-block; vertical-align: 1px; margin-left: .35rem;
+  font: 600 .68rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase;
+  padding: .3rem .5rem; border-radius: 999px; color: var(--ink-2);
+  background: var(--bg-sunken); border: 1px dashed var(--ink-3);
+}
+.status { display: flex; gap: .6rem; align-items: flex-start; font-size: .92rem; color: var(--ink-2); background: var(--bg-sunken); border: 1px dashed var(--rule); border-radius: 10px; padding: .75rem 1rem; margin: 1.6rem 0 0; }
+.status strong { color: var(--ink); }
+.topic-map { display: grid; grid-template-columns: 1fr 1.35fr; gap: 1rem; margin-top: .6rem; }
+@media (max-width: 600px) { .topic-map { grid-template-columns: 1fr; } }
+.topic-col { border-radius: 12px; padding: 1rem 1.1rem; border: 1px solid var(--rule); background: var(--bg); }
+.topic-head { display: flex; align-items: center; gap: .5rem; font-weight: 600; font-size: .92rem; margin: 0 0 .6rem; }
+.topic-head i { width: .7rem; height: .7rem; border-radius: 99px; display: inline-block; }
+.topic-ba .topic-head i { background: var(--series-2); }
+.topic-csr .topic-head i { background: var(--series-1); }
+.topic-ba { border-top: 3px solid var(--series-2); }
+.topic-csr { border-top: 3px solid var(--series-1); }
+.topic-col ul { list-style: none; padding: 0; margin: 0 0 .7rem; }
+.topic-col li { font-size: .9rem; padding: .35rem 0; border-bottom: 1px solid var(--rule); }
+.topic-col li:last-child { border-bottom: 0; }
+.topic-note { font-size: .82rem; color: var(--ink-3); margin: 0; }
+.outcomes strong { font-size: 1.25rem; line-height: 1.25; }
 
 /* ---------- about / cv ---------- */
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 3.5rem; align-items: start; }

@@ -8,6 +8,7 @@ layout: default
       <p class="eyebrow">{{ page.kicker }}</p>
       <h1>{{ page.title }}</h1>
       <p class="dek">{{ page.dek }}</p>
+      {% if page.status %}<p class="status">{% include icon.html name="lock" %}<span>{{ page.status }}</span></p>{% endif %}
       {% if page.glance %}
       <dl class="glance">
         {% for g in page.glance %}<div><dt>{{ g.label }}</dt><dd>{{ g.value }}</dd></div>{% endfor %}
@@ -21,7 +22,7 @@ layout: default
     {% endif %}
     <div class="cs-body prose">
       {{ content }}
-      <p class="note-anon">{% include icon.html name="lock" %}<span>{{ page.privacy_note | default: "Partner organizations and participants are anonymized. Charts are redrawn from summary statistics; no raw or participant-level data is shown." }}</span></p>
+      <p class="note-anon">{% include icon.html name="lock" %}<span>{{ page.privacy_note | default: "Partner organizations and participants are anonymized. Figures are schematics that show the direction of findings only; no estimates, raw or participant-level data are shown." }}</span></p>
     </div>
     {% assign works = site.work | sort: "order" %}
     {% for w in works %}{% if w.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}

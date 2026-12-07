@@ -7,15 +7,15 @@ experience:
     when: 2021 – 2026
     points:
       - Led 80+ end-to-end mixed-methods studies (N = 80–300 each), spanning survey design, in-depth interviews, concept testing and online A/B experiments.
-      - Designed controlled experiments on creative and messaging variants, driving a 15% lift in brand attitudes; analyzed in R with ANOVA, regression, mediation and factor analysis.
-      - Partnered with nonprofit leadership to diagnose low engagement; designed a multi-study program and online A/B tests that improved click-through rate by 58%.
+      - Designed controlled experiments on creative and messaging variants to measure their effect on brand attitudes; analyzed in R with ANOVA, regression, mediation and factor analysis.
+      - Partnered with nonprofit leadership to diagnose low engagement; designed a multi-study program and A/B tests whose winning message improved click-through in a live campaign.
       - Analyzed 6+ months of social media data across 50+ brands using regression, time-series and difference-in-differences methods.
       - Synthesized 200+ unstructured sources with NLP and topic modeling for marketing and product stakeholders.
   - role: Research Consultant (freelance)
     org: Remote
     when: 2025 – present
     points:
-      - Interviewed self-published authors to redefine success metrics; recommendations improved ad conversion by 13%.
+      - Interviewed self-published authors to redefine success metrics; recommendations improved ad conversion.
       - Designed and built an interactive dashboard and data pipeline giving creators near-real-time performance feedback.
   - role: Instructor of Record & Teaching Assistant
     org: University of Kansas · The University of Texas at Dallas

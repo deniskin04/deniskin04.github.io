@@ -4,26 +4,26 @@ order: 1
 thumb: csr
 kicker: "Dissertation · Experiments + text analytics"
 summary: "Five experiments and a 25-year literature topic model show that consumers treat corporate responsibility and brand activism as different things, and misread how much other people support each."
-chips: ["5 experiments", "Mediation & moderation", "Topic modeling", "R"]
-result_value: "N ≈ 2,000"
-result_label: "participants across five experiments"
+chips: ["5 experiments", "Mediation & moderation", "Segmentation", "Topic modeling", "R"]
+takeaway: "Averages hid two opposite segments, so the “no effect” topline was wrong."
 dek: "Brands are told to “stand for something,” but most teams lump responsibility programs and activist statements together. My dissertation tested, with two methods at two levels, whether people actually see them the same way."
+status: "<strong>Unpublished research.</strong> Manuscripts are in preparation, so this page shares the questions, design and direction of findings only. I’m happy to walk through the full results in conversation."
 glance:
   - label: Role
     value: "Lead researcher, end to end (PhD dissertation)"
   - label: Timeline
     value: "2022 – 2026"
   - label: Methods
-    value: "Social listening, lab observation, survey, 5 online experiments, structural topic modeling"
+    value: "Social listening, lab observation, survey, 5 online experiments (≈2,000 participants), structural topic modeling (148 papers)"
   - label: Tools
     value: "Qualtrics, Prolific, R (lme4, emmeans, bruceR · PROCESS, stm, tidyverse)"
 outcomes:
-  - value: "+0.8 pts"
-    label: "Largest self–other gap in predicted CSR support (7-pt scale). For activism the gap was zero."
-  - value: "2 segments"
-    label: "Liberal and conservative predictions for activism moved in opposite directions and cancelled out in the average"
-  - value: "148 papers"
-    label: "25 years of research topic-modeled into a 9-theme map of where the two practices diverge"
+  - value: "Not the same thing"
+    label: "Consumers judge responsibility programs and activist stances through different lenses"
+  - value: "Hidden segments"
+    label: "Opposite reactions cancelled out in the average, so segmenting changed the conclusion"
+  - value: "A map of the field"
+    label: "A 9-theme structure showing where the two practices converge and diverge"
 ---
 
 <h2><span class="num">01</span> The problem</h2>
@@ -41,7 +41,7 @@ Decision makers kept asking the same questions. **What do people actually mean b
 </div>
 
 <div class="phase">
-<h3>Five controlled experiments <small>N = 1,995, online panel</small></h3>
+<h3>Five controlled experiments <small>≈2,000 participants, online panel</small></h3>
 <p>I used within-subject, between-subject and mixed 2 × 2 designs (target: <em>self vs. the average American</em> × initiative: <em>CSR vs. BA</em>) to isolate the misprediction, test moral legitimacy as the mechanism (mediation), check political orientation as a moderator, and see whether the gap reaches a behavioral choice.</p>
 </div>
 
@@ -52,17 +52,19 @@ Decision makers kept asking the same questions. **What do people actually mean b
 
 <h2><span class="num">03</span> What I found</h2>
 
-People consistently predicted that **they** support CSR more than the average American does. Since both estimates come from the same population, that gap is a misprediction. The gap came from CSR’s higher perceived *moral legitimacy*. Brand activism showed no aggregate gap at all.
+People consistently predicted that **they** support CSR more than the average American does. Since both estimates come from the same population, that gap is a misprediction. The gap came from CSR’s higher perceived *moral legitimacy*. Brand activism showed no overall gap.
 
-{% include figures/csr-gap.html %}
+{% include figures/csr-pattern.html %}
 
-The flat average for activism was misleading. **Liberal-leaning participants rated their own support above others’, and conservative-leaning participants did the reverse, so the two segments cancelled out.** Reporting only the topline would have hidden the most important result.
+The flat result for activism was misleading. When I split by political orientation, **liberal-leaning and conservative-leaning participants mispredicted in opposite directions, and the two cancelled out.** Reporting only the topline would have hidden the most important finding.
 
-The gap also reached behavior. When choosing a product *for themselves*, people picked the CSR option more readily than when choosing *for others* (4.40 vs. 3.74).
+{% include figures/activism-segments.html %}
+
+The gap also reached behavior. People chose the CSR option more readily when choosing *for themselves* than when choosing *for others*.
 
 {% include figures/topics.html %}
 
-The topic model told the same story at the level of the field. CSR research spans operations, strategy, finance and stakeholders, the signature of an institutionalized practice. Brand-activism research is concentrated in stance evaluation, with authenticity and the firm’s standing to speak as recurring concerns.
+The topic model told the same story at the level of the whole field: CSR looks like an institutionalized practice, while activism is still being argued over.
 
 <h2><span class="num">04</span> Recommendations</h2>
 
