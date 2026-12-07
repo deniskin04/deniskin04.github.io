@@ -1,79 +1,69 @@
 ---
-title: "Doing good vs. taking a stand"
+title: "How consumers judge CSR vs. brand activism"
 order: 1
 thumb: csr
-kicker: "Dissertation · Experiments + text analytics"
-summary: "Five experiments and a 25-year literature topic model show that consumers treat corporate responsibility and brand activism as different things, and misread how much other people support each."
-chips: ["5 experiments", "Mediation & moderation", "Segmentation", "Topic modeling", "R"]
-takeaway: "Averages hid two opposite segments, so the “no effect” topline was wrong."
-dek: "Brands are told to “stand for something,” but most teams lump responsibility programs and activist statements together. My dissertation tested, with two methods at two levels, whether people actually see them the same way."
-status: "<strong>Unpublished research.</strong> Manuscripts are in preparation, so this page shares the questions, design and direction of findings only. I’m happy to walk through the full results in conversation."
+kicker: "PhD dissertation · 2022–2026"
+summary: "My dissertation compares corporate social responsibility with brand activism, using five online experiments and a topic model of the marketing literature."
+chips: ["Experiments", "Mediation & moderation", "Topic modeling", "R"]
+dek: "Companies increasingly take public positions on social issues, and most advice treats a sustainability program and a political statement as the same kind of move. My dissertation tested whether consumers see them the same way."
+status: "<strong>Unpublished research.</strong> The papers from this project are still in preparation, so I’ve left out the estimates and only describe the direction of the results. I’m glad to go through the full results in person."
 glance:
   - label: Role
-    value: "Lead researcher, end to end (PhD dissertation)"
+    value: "Lead researcher (PhD dissertation)"
   - label: Timeline
     value: "2022 – 2026"
   - label: Methods
-    value: "Social listening, lab observation, survey, 5 online experiments (≈2,000 participants), structural topic modeling (148 papers)"
+    value: "Social listening, lab observation, a survey, five online experiments (about 2,000 participants), structural topic modeling (148 papers)"
   - label: Tools
     value: "Qualtrics, Prolific, R (lme4, emmeans, bruceR · PROCESS, stm, tidyverse)"
-outcomes:
-  - value: "Not the same thing"
-    label: "Consumers judge responsibility programs and activist stances through different lenses"
-  - value: "Hidden segments"
-    label: "Opposite reactions cancelled out in the average, so segmenting changed the conclusion"
-  - value: "A map of the field"
-    label: "A 9-theme structure showing where the two practices converge and diverge"
 ---
 
-<h2><span class="num">01</span> The problem</h2>
+<h2><span class="num">01</span> Background</h2>
 
-Consumers say they want companies to act on social issues, and firms have responded with everything from sustainability programs to public stances on divisive topics. The stakes are asymmetric: online reactions are fast and amplified, and a misjudged stance can cost far more than it earns.
+Corporate social responsibility (CSR) covers things like sustainability programs, charitable giving and fair labor practices. Brand activism is when a brand publicly takes a side on a contested social or political issue. Firms often treat the two as interchangeable, and so does much of the research. They carry very different risks, though, because public reactions to a political stance tend to be fast and often hostile.
 
-Decision makers kept asking the same questions. **What do people actually mean by “activism”? Which kinds of engagement carry the risk?** Most guidance treated corporate social responsibility (CSR) and brand activism (BA) as interchangeable. My research question: *do consumers judge them differently, and do they misjudge how others see them?*
+I wanted to know whether consumers distinguish between the two, and whether they misjudge how other people feel about each.
 
-<h2><span class="num">02</span> Approach</h2>
+<h2><span class="num">02</span> What I did</h2>
 
 <div class="phase">
-<h3>Discovery <small>qual + secondary data</small></h3>
-<p>Two parallel streams. On the brand side I used social listening and media analysis to see how firms communicate. On the consumer side I ran a 20-person observational lab session. I synthesized both into a codebook, then ran a follow-up survey (N = 260) to check whether the patterns held in a broader sample.</p>
-<p><strong>Insight:</strong> brands carefully separate their programs, but consumers don’t. Consumers fixate on controversy and lump very different corporate actions together.</p>
+<h3>Discovery <small>qualitative work and secondary data</small></h3>
+<p>I started with social listening and a review of how brands describe their own initiatives, and ran an observational lab session with 20 participants. I coded both sources with a shared codebook, then followed up with a survey of 260 people. Brands drew careful lines between their programs, while consumers mostly reacted to whether something seemed controversial.</p>
 </div>
 
 <div class="phase">
-<h3>Five controlled experiments <small>≈2,000 participants, online panel</small></h3>
-<p>I used within-subject, between-subject and mixed 2 × 2 designs (target: <em>self vs. the average American</em> × initiative: <em>CSR vs. BA</em>) to isolate the misprediction, test moral legitimacy as the mechanism (mediation), check political orientation as a moderator, and see whether the gap reaches a behavioral choice.</p>
+<h3>Experiments <small>five studies, about 2,000 participants</small></h3>
+<p>Participants predicted support for either CSR or brand activism, for themselves or for the average American. Across studies I used within-subjects, between-subjects and mixed designs. I tested perceived moral legitimacy as the mechanism with mediation analysis and political orientation as a moderator. The last study asked people to choose a product, to see whether the effect carried over into a decision.</p>
 </div>
 
 <div class="phase">
-<h3>Literature-scale text analysis <small>148 papers, 2000–2025</small></h3>
-<p>I built a corpus of marketing papers on both practices and compared LDA and structural topic models across a range of K. I selected a 9-topic solution on fit and interpretability and traced how the topics shifted over time. Domain experts labeled the topics.</p>
+<h3>Topic model of the literature <small>148 papers, 2000–2025</small></h3>
+<p>For the second essay I collected marketing papers on CSR and brand activism published over 25 years. I compared LDA and structural topic models over a range of topic counts and chose a nine-topic solution based on model fit and how interpretable the topics were. Two domain experts labeled the topics.</p>
 </div>
 
-<h2><span class="num">03</span> What I found</h2>
+<h2><span class="num">03</span> Results</h2>
 
-People consistently predicted that **they** support CSR more than the average American does. Since both estimates come from the same population, that gap is a misprediction. The gap came from CSR’s higher perceived *moral legitimacy*. Brand activism showed no overall gap.
+People predicted that they personally support CSR more than the average American does. Both estimates come from the same population, so the difference is a misprediction. The mediation analysis pointed to moral legitimacy: people see CSR as more legitimate, and that perception predicted support more strongly for themselves than for others. For brand activism there was no overall difference.
 
 {% include figures/csr-pattern.html %}
 
-The flat result for activism was misleading. When I split by political orientation, **liberal-leaning and conservative-leaning participants mispredicted in opposite directions, and the two cancelled out.** Reporting only the topline would have hidden the most important finding.
+The brand activism result looked like a null effect until I split the sample by political orientation. Liberal-leaning participants predicted more support for themselves than for others, and conservative-leaning participants predicted less. In the overall average the two groups canceled out.
 
 {% include figures/activism-segments.html %}
 
-The gap also reached behavior. People chose the CSR option more readily when choosing *for themselves* than when choosing *for others*.
+In the choice study, people picked the CSR product more often when choosing for themselves than when choosing for someone else.
 
 {% include figures/topics.html %}
 
-The topic model told the same story at the level of the whole field: CSR looks like an institutionalized practice, while activism is still being argued over.
+In the literature, CSR research spans operations, strategy, finance and stakeholder relationships. Brand activism research sits in a few topics about evaluating a firm’s stance, such as whether it seems authentic and whether the firm has any business speaking on the issue.
 
 <h2><span class="num">04</span> Recommendations</h2>
 
-- **Don’t treat stated support as demand.** People endorse CSR for themselves but discount it when deciding for others, such as group, gift or workplace purchases.
-- **Close the gap with descriptive norms.** The error is underestimating *others’* support. Showing how many people actually back an initiative is a direct, testable lever.
-- **Frame CSR in concrete, nonpartisan terms.** Local benefits and clear stakeholder outcomes keep it from being read as politically coded.
-- **Segment before you average activism data.** Opposite reactions can net out to “neutral.” Activism has not earned the moral legitimacy CSR has, so engage cautiously and avoid looking politicized.
+- Be careful with stated support for CSR. People endorse it for themselves but give it less weight when buying for someone else, for example gifts or workplace purchases.
+- The misprediction is about other people’s support, so messages that show how many customers back an initiative are worth testing.
+- CSR described in terms of local, concrete outcomes is less likely to be read as political.
+- Break brand activism results down by segment before reporting an average, since groups can react in opposite directions.
 
-<div class="callout">
-<p class="eyebrow">What this shows about how I work</p>
-<p>I start with qualitative work to reframe a fuzzy question, then use controlled experiments to find the mechanism, and check for subgroups before reporting a topline. The transferable skill is reducing ambiguity in high-visibility, high-risk decisions.</p>
-</div>
+<h2><span class="num">05</span> Limitations and next steps</h2>
+
+Most of these studies measure predicted support and stated intentions, not purchases, and the choice study used one hypothetical scenario. A field study of real purchases would be the next step, ideally in settings where people buy on behalf of others. I’d also like to test whether showing other customers’ support closes the gap.
