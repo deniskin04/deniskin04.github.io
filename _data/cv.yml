@@ -1,91 +1,65 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Viacheslav "Slava" Deniskin
-    - name: Email
-      value: Viacheslav.Deniskin@ku.edu
-    - name: Languages
-      value: English, Russian, German
+# Edit this file to update the CV page (/cv/). No phone numbers or private
+# emails here — the site is public.
 
-- title: Education
-  type: time_table
-  contents:
-    - title: Ph.D. in Marketing, Consumer Behavior Track
-      institution: University of Kansas, Lawrence, Kansas, US
-      year: 2021 - 2026
-      description:
-        - "Dissertation: Two Essays on Brand Activism versus Corporate Social Responsibility"
-    - title: M.S. in Marketing
-      institution: The University of Texas at Dallas, Richardson, Texas, US
-      year: 2019 - 2021
-      description:
-        - "GPA: 3.83/4.0"
-    - title: B.S. in Accounting & Finance
-      institution: University of Warwick, Warwick Business School, Coventry, UK
-      year: 2016 - 2019
-      description:
-        - "With Honours, Second Class: Upper Division"
+experience:
+  - role: Quantitative & User Researcher (PhD researcher)
+    org: University of Kansas, School of Business
+    when: 2021 – 2026
+    points:
+      - Led 80+ end-to-end mixed-methods studies (N = 80–300 each), spanning survey design, in-depth interviews, concept testing and online A/B experiments.
+      - Designed controlled experiments on creative and messaging variants, driving a 15% lift in brand attitudes; analyzed in R with ANOVA, regression, mediation and factor analysis.
+      - Partnered with nonprofit leadership to diagnose low engagement; designed a multi-study program and online A/B tests that improved click-through rate by 58%.
+      - Analyzed 6+ months of social media data across 50+ brands using regression, time-series and difference-in-differences methods.
+      - Synthesized 200+ unstructured sources with NLP and topic modeling for marketing and product stakeholders.
+  - role: Research Consultant (freelance)
+    org: Remote
+    when: 2025 – present
+    points:
+      - Interviewed self-published authors to redefine success metrics; recommendations improved ad conversion by 13%.
+      - Designed and built an interactive dashboard and data pipeline giving creators near-real-time performance feedback.
+  - role: Instructor of Record & Teaching Assistant
+    org: University of Kansas · The University of Texas at Dallas
+    when: 2020 – 2026
+    points:
+      - Taught Digital Marketing & Social Media (two semesters; student ratings 4.2 and 4.6 / 5), with a focus on analytics, A/B testing and conversion optimization.
+      - Guest-lectured on influencer marketing and integrated marketing communications; 300+ students and participants reached.
+  - role: Summer Intern
+    org: Kraft Heinz UK, London
+    when: 2018
+    points:
+      - Partnered with sales leadership to define 5 KPIs and built an Excel dashboard over weekly field data to inform customer-retention strategy.
+  - role: Intern
+    org: John Deere, Moscow
+    when: 2017
+    points:
+      - Early-career experience in business operations and stakeholder communication.
 
-- title: Experience
-  type: time_table
-  contents:
-    - title: Graduate Research & Teaching Assistant
-      institution: University of Kansas School of Business, Lawrence, Kansas, US
-      year: 2021 - 2026
-      description:
-        - Designed and analyzed consumer behavior experiments in Qualtrics and R.
-        - Built reproducible data-cleaning, modeling, and visualization workflows.
-        - Taught undergraduate Digital Marketing and guest lectured on influencer marketing and integrated marketing communications.
-    - title: Teaching Assistant
-      institution: The University of Texas at Dallas, Naveen Jindal School of Management, Richardson, Texas, US
-      year: 2020 - 2021
-      description:
-        - Supported marketing coursework through instruction, grading, and student-facing course operations.
-    - title: Summer Intern
-      institution: Kraft Heinz UK, London, United Kingdom
-      year: 2018
-      description:
-        - Designed an interactive Excel dashboard for weekly field-sales data.
-        - Implemented new KPIs and reusable loyalty-scheme templates.
-    - title: Intern
-      institution: John Deere, Moscow, Russia
-      year: 2017
-      description:
-        - Built early-career experience in business operations and stakeholder communication.
+education:
+  - degree: Ph.D., Marketing (Consumer Behavior)
+    org: University of Kansas
+    when: 2026
+    note: "Dissertation: Two Essays on Brand Activism versus Corporate Social Responsibility"
+  - degree: M.S., Marketing
+    org: The University of Texas at Dallas
+    when: 2021
+    note: "Dean’s Academic Excellence Scholarship · GPA 3.83 / 4.0"
+  - degree: B.S., Accounting & Finance (Honours)
+    org: University of Warwick, Warwick Business School
+    when: 2019
+    note: "Second Class, Upper Division"
 
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/deniskin04">GitHub projects</a>
-      year: ongoing
-      description: Research, analytics, and website projects.
+honors:
+  - when: 2021
+    what: Runner-up, I-COM Data Science Hackathon
+  - when: 2018
+    what: Runner-up, Warwick University Hult Prize
 
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2021
-      items:
-        - Runner-up, I-COM Data Science Hackathon
-    - year: 2018
-      items:
-        - Runner-up, Warwick University Hult Prize
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Consumer behavior
-      items:
-        - Brand activism
-        - Corporate social responsibility
-        - Consumer responses to sociopolitical brand messaging
-    - title: Methods
-      items:
-        - Experimental design
-        - Statistical modeling
-        - Topic modeling and unstructured data analysis
-
-- title: Other Interests
-  type: list
-  contents:
-    - Data visualization, marketing analytics, and applied research communication.
+skills:
+  - label: Research methods
+    value: User interviews, concept & usability testing, surveys, experiment design, A/B testing, factor & mediation analysis, regression, multilevel models, time series, difference-in-differences
+  - label: Text & data
+    value: NLP, topic modeling (LDA, STM), sentiment analysis, dashboards & data pipelines
+  - label: Tools
+    value: R (tidyverse, ggplot2, Shiny), Python (pandas, Dash), SQL, Qualtrics, SPSS, Tableau, Excel
+  - label: Languages
+    value: English and Russian (fluent), German

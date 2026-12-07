@@ -1,0 +1,13 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="{{ '/' | relative_url }}">Slava Deniskin<span>, PhD</span></a>
+    <nav class="site-nav" aria-label="Main">
+      {%- for item in site.nav -%}
+        {%- assign item_url = item.url | relative_url -%}
+        <a href="{{ item_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- endfor -%}
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">{% include icon.html name="sun" %}</button>
+    </nav>
+  </div>
+</header>

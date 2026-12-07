@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<article>
+  <div class="prose-wrap">
+    <header class="cs-head">
+      <a class="back" href="{{ '/#work' | relative_url }}">{% include icon.html name="back" %} All work</a>
+      <p class="eyebrow">{{ page.kicker }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="dek">{{ page.dek }}</p>
+      {% if page.glance %}
+      <dl class="glance">
+        {% for g in page.glance %}<div><dt>{{ g.label }}</dt><dd>{{ g.value }}</dd></div>{% endfor %}
+      </dl>
+      {% endif %}
+    </header>
+    {% if page.outcomes %}
+    <div class="outcomes">
+      {% for o in page.outcomes %}<div><strong>{{ o.value }}</strong><span>{{ o.label }}</span></div>{% endfor %}
+    </div>
+    {% endif %}
+    <div class="cs-body prose">
+      {{ content }}
+      <p class="note-anon">{% include icon.html name="lock" %}<span>{{ page.privacy_note | default: "Partner organizations and participants are anonymized. Charts are redrawn from summary statistics; no raw or participant-level data is shown." }}</span></p>
+    </div>
+    {% assign works = site.work | sort: "order" %}
+    {% for w in works %}{% if w.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+    {% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+    <nav class="cs-next" aria-label="More case studies">
+      {% if prev_i >= 0 %}{% assign p = works[prev_i] %}<a href="{{ p.url | relative_url }}"><span>← Previous</span><strong>{{ p.title }}</strong></a>{% endif %}
+      {% if next_i < works.size %}{% assign n = works[next_i] %}<a class="next" href="{{ n.url | relative_url }}"><span>Next →</span><strong>{{ n.title }}</strong></a>{% endif %}
+    </nav>
+  </div>
+</article>

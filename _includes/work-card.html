@@ -1,0 +1,11 @@
+{%- assign w = include.work -%}
+<article class="card">
+  <div class="card-thumb">{% include thumbs/{{ w.thumb }}.svg %}</div>
+  <div class="card-body">
+    <p class="card-kicker">{{ w.kicker }}</p>
+    <h3><a href="{{ w.url | relative_url }}">{{ w.title }}</a></h3>
+    <p>{{ w.summary }}</p>
+    <ul class="chips">{% for c in w.chips %}<li>{{ c }}</li>{% endfor %}</ul>
+    <p class="card-result"><strong>{{ w.result_value }}</strong> {{ w.result_label }}</p>
+  </div>
+</article>

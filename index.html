@@ -1,0 +1,91 @@
+---
+layout: default
+title: Slava Deniskin, PhD · Mixed-methods researcher
+---
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">PhD · Mixed-methods &amp; quantitative UX researcher</p>
+      <h1>I study how people make decisions, and turn the evidence into <em>choices teams can act on.</em></h1>
+      <p class="lede">I’m Slava Deniskin, a consumer-behavior PhD (University of Kansas, 2026). I run research end to end: interviews to frame the problem, experiments to find what actually drives behavior, and clear stories stakeholders can use.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#work">See selected work {% include icon.html name="arrow" %}</a>
+        <a class="btn" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+        {% if site.resume_pdf %}<a class="btn" href="{{ '/assets/pdf/' | append: site.resume_pdf | relative_url }}">{% include icon.html name="download" %} Résumé</a>{% endif %}
+      </div>
+      {% include socials.html %}
+    </div>
+    <figure class="portrait">
+      <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Portrait of Slava Deniskin" width="720" height="900" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="proof" aria-label="Highlights">
+  <ul>
+    <li><strong>80+</strong><span>end-to-end studies, from interviews to online experiments</span></li>
+    <li><strong>~2,000</strong><span>participants across my dissertation experiments</span></li>
+    <li><strong>+58%</strong><span>click-through from a field-tested message reframe</span></li>
+    <li><strong>+13%</strong><span>ad conversion from interview-led product changes</span></li>
+  </ul>
+</section>
+
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Selected work</p>
+        <h2>Four projects, problem to outcome</h2>
+      </div>
+      <p>Each case study walks through the question, the methods, what I found and what changed. Partners and participants are anonymized.</p>
+    </div>
+    <div class="work-grid">
+      {% assign works = site.work | sort: "order" %}
+      {% for w in works %}{% include work-card.html work=w %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="approach">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">How I work</p>
+        <h2>Ambiguous question in, clear decision out</h2>
+      </div>
+      <p>I match the method to the decision. Qual when the problem is still fuzzy, experiments when we need to know what causes what.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Frame</h3><p>Write the problem statement, identify who decides, and agree on what success looks like before collecting anything.</p></li>
+      <li><h3>Explore</h3><p>Start from data that already exists and qualitative work: interviews, observation, listening. Learn the most for the least cost.</p></li>
+      <li><h3>Test</h3><p>Turn the strongest hypotheses into controlled experiments and surveys that isolate the causal driver.</p></li>
+      <li><h3>Tell the story</h3><p>Turn findings into insights and insights into recommendations, without ambiguity, for technical and non-technical audiences.</p></li>
+    </ol>
+    <div class="toolkit">
+      <div>
+        <h3>Qualitative</h3>
+        <ul><li>Moderated 1:1 interviews</li><li>Concept testing</li><li>Observational lab sessions</li><li>Thematic synthesis &amp; codebooks</li><li>Persona development</li></ul>
+      </div>
+      <div>
+        <h3>Quantitative</h3>
+        <ul><li>Survey &amp; experiment design, A/B tests</li><li>ANOVA, regression, mediation &amp; moderation</li><li>Multilevel &amp; mixed-effects models</li><li>Measurement, scales &amp; reliability</li><li>Time series &amp; difference-in-differences</li></ul>
+      </div>
+      <div>
+        <h3>Data &amp; tools</h3>
+        <ul><li>R, Python, SQL</li><li>Qualtrics, Prolific &amp; online panels</li><li>Text mining &amp; topic models</li><li>Dashboards: Dash, Shiny, Tableau</li><li>AI-assisted analysis (Claude Code, Codex)</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta">
+  <div class="wrap">
+    <p class="eyebrow">Let’s talk</p>
+    <h2>Looking for a researcher who can run the whole study?</h2>
+    <p>I’m open to UX research, consumer insights and quantitative research roles. I’m open to relocation and authorized to work in the U.S.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="mailto:{{ site.email }}">{% include icon.html name="mail" %} {{ site.email }}</a>
+      <a class="btn" href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener">{% include icon.html name="linkedin" %} LinkedIn</a>
+    </div>
+  </div>
+</section>

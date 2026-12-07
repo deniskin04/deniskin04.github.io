@@ -1,0 +1,62 @@
+---
+layout: default
+title: CV
+description: Experience, education and skills of Slava Deniskin, PhD.
+permalink: /cv/
+---
+<div class="prose-wrap">
+  <header class="page-head">
+    <p class="eyebrow">Curriculum vitae</p>
+    <h1>Experience &amp; education</h1>
+    <div class="btn-row">
+      {% if site.resume_pdf %}<a class="btn btn-primary" href="{{ '/assets/pdf/' | append: site.resume_pdf | relative_url }}">{% include icon.html name="download" %} Download résumé (PDF)</a>{% endif %}
+      <a class="btn" href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener">{% include icon.html name="linkedin" %} LinkedIn</a>
+    </div>
+  </header>
+
+  <section class="cv-section">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      {% for e in site.data.cv.experience %}
+      <li>
+        <span class="when">{{ e.when }}</span>
+        <div>
+          <h3>{{ e.role }}</h3>
+          <p class="where">{{ e.org }}</p>
+          <ul>{% for p in e.points %}<li>{{ p }}</li>{% endfor %}</ul>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="cv-section">
+    <h2>Education</h2>
+    <ol class="timeline">
+      {% for e in site.data.cv.education %}
+      <li>
+        <span class="when">{{ e.when }}</span>
+        <div>
+          <h3>{{ e.degree }}</h3>
+          <p class="where">{{ e.org }}</p>
+          {% if e.note %}<p class="muted" style="margin:0;font-size:.92rem">{{ e.note }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="cv-section">
+    <h2>Skills</h2>
+    <dl class="skill-grid">
+      {% for s in site.data.cv.skills %}<dt>{{ s.label }}</dt><dd>{{ s.value }}</dd>{% endfor %}
+    </dl>
+  </section>
+
+  <section class="cv-section" style="padding-bottom:4rem">
+    <h2>Honors</h2>
+    <ol class="timeline">
+      {% for h in site.data.cv.honors %}<li><span class="when">{{ h.when }}</span><div><h3 style="font-weight:500">{{ h.what }}</h3></div></li>{% endfor %}
+    </ol>
+  </section>
+</div>

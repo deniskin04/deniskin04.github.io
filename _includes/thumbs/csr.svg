@@ -1,0 +1,12 @@
+<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+  <g stroke="currentColor" stroke-opacity=".18"><path d="M40 40h240M40 80h240M40 120h240"/></g>
+  <g stroke="currentColor" stroke-width="3" stroke-linecap="round">
+    <path d="M118 40h74" stroke-opacity=".55"/><path d="M98 80h22" stroke-opacity=".55"/><path d="M110 120h92" stroke-opacity=".55"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="192" cy="40" r="9"/><circle cx="120" cy="80" r="9"/><circle cx="202" cy="120" r="9"/>
+  </g>
+  <g fill="var(--bg-raised)" stroke="currentColor" stroke-width="3">
+    <circle cx="118" cy="40" r="8"/><circle cx="98" cy="80" r="8"/><circle cx="110" cy="120" r="8"/>
+  </g>
+</svg>
