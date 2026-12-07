@@ -18,7 +18,7 @@ scholar: 4PtxUAYAAAAJ
 
 # Résumé PDF: drop the file in assets/pdf/ and put its name here to show the
 # download button. Leave empty to hide the button.
-resume_pdf:
+resume_pdf: Viacheslav_Deniskin_Resume.pdf
 
 # Contact form endpoint (Formspree)
 formspree: https://formspree.io/f/mvgqjddl
