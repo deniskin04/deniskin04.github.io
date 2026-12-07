@@ -1,6 +1,6 @@
 ---
 title: "Comment analytics pipeline for a group of authors"
-order: 4
+order: 5
 thumb: dashboard
 kicker: "Freelance data science · 2025–present"
 summary: "A Python ETL pipeline, transformer sentiment scoring and topic models over about 90,000 reader comments, feeding a Dash dashboard the authors use every week."

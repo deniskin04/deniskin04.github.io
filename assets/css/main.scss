@@ -201,6 +201,21 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
 
 .card-result em { font-style: normal; font-weight: 600; color: var(--accent); }
 
+/* odd number of cards: the first one spans the row, side by side */
+@media (min-width: 761px) {
+  .work-grid > .card:first-child:nth-last-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: 1.15fr 1fr; }
+  .work-grid > .card:first-child:nth-last-child(odd) .card-thumb { aspect-ratio: auto; min-height: 15rem; border-bottom: 0; border-right: 1px solid var(--rule); }
+}
+
+/* ---------- replication scorecard ---------- */
+.scorecard { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.scorecard th, .scorecard td { text-align: left; padding: .75rem .9rem .75rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.scorecard th { font: 600 .74rem/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.scorecard td:first-child { font-weight: 600; color: var(--ink); }
+.scorecard .tag { display: inline-block; font: 600 .74rem/1 var(--sans); padding: .3rem .55rem; border-radius: 999px; white-space: nowrap; }
+.scorecard .yes { background: var(--accent-soft); color: var(--accent); }
+.scorecard .part { background: var(--bg-sunken); color: var(--ink-2); border: 1px dashed var(--ink-3); }
+
 /* ---------- CTA band ---------- */
 .cta { text-align: center; }
 .cta h2 { margin-bottom: .6rem; }

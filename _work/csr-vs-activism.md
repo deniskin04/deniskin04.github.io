@@ -1,9 +1,9 @@
 ---
-title: "How consumers judge CSR vs. brand activism"
-order: 3
+title: "Doing good vs. taking a stand"
+order: 4
 thumb: csr
 kicker: "PhD dissertation · 2022–2026"
-summary: "Five randomized online experiments with about 2,000 participants, analyzed with mixed-effects models and mediation, plus a structural topic model of 25 years of research."
+summary: "How consumers judge corporate social responsibility versus brand activism: five randomized online experiments with about 2,000 participants, mixed-effects and mediation models, and a topic model of 25 years of research."
 chips: ["Survey experiments", "Mixed-effects models", "Mediation", "Heterogeneous effects", "Topic modeling", "R"]
 dek: "Companies increasingly take public positions on social issues, and most advice treats a sustainability program and a political statement as the same kind of move. My dissertation tested whether consumers see them the same way."
 status: "<strong>Unpublished research.</strong> The papers from this project are still in preparation, so I’ve left out the estimates and only describe the direction of the results. I’m glad to go through the full results in person."
